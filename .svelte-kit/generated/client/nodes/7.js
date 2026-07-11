@@ -1,0 +1,1 @@
+export { default as component } from "../../../../src/routes/tournaments/[id]/match/[matchId]/+page.svelte";
